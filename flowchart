@@ -1,0 +1,17 @@
+[Start]
+   ↓
+[Input Name, Goal, Saved, Date]
+   ↓
+[Calculate Remaining & Days Left]
+   ↓
+[Saved ≥ Goal?]
+   ↓ Yes → [Display Goal Achieved]
+   ↓ No
+[Display Remaining]
+   ↓
+[Days Left ≤ 5 AND Not Achieved?]
+   ↓ Yes → [Show Warning]
+   ↓ No
+[Display Result]
+   ↓
+[End]

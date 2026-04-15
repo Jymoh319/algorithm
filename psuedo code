@@ -1,0 +1,35 @@
+START
+
+DECLARE:
+  userName
+  goalAmount
+  savedAmount
+  targetDate
+  todayDate
+  remainingAmount
+  daysLeft
+
+INPUT userName
+INPUT goalAmount
+INPUT savedAmount
+INPUT targetDate
+
+SET todayDate = current date
+
+CALCULATE remainingAmount = goalAmount - savedAmount
+CALCULATE daysLeft = targetDate - todayDate
+
+IF savedAmount >= goalAmount THEN
+  DISPLAY "Goal Achieved!"
+ELSE
+  DISPLAY remainingAmount
+END IF
+
+IF daysLeft <= 5 AND savedAmount < goalAmount THEN
+  DISPLAY "Warning: Goal deadline approaching!"
+END IF
+
+DISPLAY userName
+DISPLAY goal progress
+
+END
